@@ -1,9 +1,31 @@
-__pycache__/
-*.py[cod]
-*.db
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+
+# Maven
+target/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
 .env
-.pytest_cache/
-*.egg-info/
-dist/
-build/
-.venv/
+
+# H2 Database
+*.db
+*.mv.db
+*.trace.db
